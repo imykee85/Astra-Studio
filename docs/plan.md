@@ -83,9 +83,7 @@ The user chooses the mode for each project or task. No mode is permanent. Claude
 
 - **Mode A, Claude-led:** Claude does the creative and technical work. Astra is used only when you ask for it.
 - **Mode B, Collaborative:** Claude and Astra share the work, and you decide which one handles each task. For example, Astra critiques a storyboard, or Claude builds the animation and Astra reviews a preview.
-- **Mode C, Astra-led:** Astra gives the instructions. Claude passes them to you and returns Astra's results to you. Claude does not carry out the work itself.
-
-**Open question on Mode C:** the blueprint's text says Claude executes Astra's instructions (files, tools and rendering) and returns the results to Astra, so Astra can review and direct the next step. The description above is the simpler version: Claude only relays. Confirm which one applies before building Mode C.
+- **Mode C, Astra-led:** you give your instructions to Astra. Astra does the job and returns the result, and Claude passes that result back to you. Astra works through the API, so it returns text, code and prompts. Anything that needs a file or a render is run by a tool that Astra's output drives, and Claude runs that tool only after you approve it.
 
 **Rules that apply in every mode:**
 - Astra is called only when you ask, or when you approve a proposed call. Claude never makes a paid call on its own.
