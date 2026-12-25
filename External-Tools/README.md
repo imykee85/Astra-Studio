@@ -1,0 +1,63 @@
+# External tools
+
+Third-party projects kept here for reference and reuse. Each folder is a copy of the original upload, unchanged except for leaving out `node_modules`.
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `cinetic/` | Cinetic v3: motion design skill and Remotion kit (`skills/cinetic/kit`) | MIT (Leonxlnx, 2026) | Kit type check and a test still render passed. Run `npm install` in `skills/cinetic/kit` first. |
+| `one-more-scroll/` | "Why your brain wants one more scroll": Metal-based render | MIT for the code (Marina, 2026). Brain models in `assets/` are CC BY-SA 3.0; head scan has its own licence (see `THIRD_PARTY_NOTICES.md`) | Needs macOS with a Metal GPU and Avenir Next fonts. Cannot run on Linux. |
+
+Check each licence before using the work commercially.
+
+## Batch 2
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `map-stories/` | Map story explainer kit | MIT | Code only. |
+| `ai-history-shorts/` | Painted 2D history Shorts | MIT | Needs ChatCut Desktop and web research. |
+| `stickman-advanced/` | Stick-figure story Shorts, advanced kit | MIT | Code only. Largest folder (about 19 MB). |
+| `explainer-reel-studio/` | Lecture-style explainer reels | MIT | Code only. |
+| `science-shorts-studio/` | Flat-vector science Shorts | MIT | Needs web search. |
+| `riddle-studio/` | Animated riddle Shorts | MIT | Code only. Includes public-domain character reference images. |
+| `story-video-studio/` | 3D low-poly survival stories | MIT | Code only. |
+| `whatif-3d-studio/` | 3D "what if" explainers | MIT | Needs Blender. |
+| `military-history-explainers/` | 3D explainers of old machines | MIT | Needs Blender EEVEE. |
+| `rule-world-studio/` | Blocky 3D rule-world stories | MIT | Needs Blender EEVEE. |
+| `mechanical-watch-playbook/` | Exploded-view mechanism films, with the "Inside the Watch" example | MIT for the code; Skeleton Watch model is CC BY 4.0 (credit it when shared); watch-simulator code is MIT | Example renderer targets macOS and Metal. The workflow works with Blender. Credits say it was made with GPT-6.3 Astra. |
+
+## Batch 3
+
+None of these have been installed or test-run here yet.
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `video-shotcraft/` | Product promos in Remotion: shot recipes, beat sync, sound design, browser editor | Apache-2.0 | Copy of the `imykee85/video-shotcraft` fork. Keep the licence and notices. |
+| `recut/` | Learns an edit style from reference videos, then edits your clips that way | MIT | |
+| `marketing-videos/` | Launch films in Remotion, reference measuring, 3D devices, sound design | MIT | Its AI footage step uses Higgsfield. |
+| `every-frame-is-code/` | Motion design rules, review checklist and a runtime | MIT | |
+| `cinematic-video-skill/` | History and brand films with original music | MIT | |
+| `cinecode/` | Films and ads made in code | MIT | Its `SKILL.md` declares an automatic hook on every message; leave it off unless wanted. |
+| `escapement/` | A finished 36 s Blender film with its source | MIT | Example only. |
+
+Remotion, used by several of these, needs a paid licence for companies above a small size.
+
+## Batch 4: video deconstruction
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `rea-video/` | Breaks a video down shot by shot and plans a remake | Apache-2.0 | Full original package (`pip install .`). |
+| `reanimate/` | Clones an animation into code and checks it frame by frame | MIT | Full original with scripts. Needs Bun, Chromium and ffmpeg. |
+| `clipmimic/` | Mimics a short video | MIT | Generation uses Replicate (paid key). |
+| `video-production-deconstructor/` | How a video was edited and animated | MIT | Guide only: the upload has no tool program. |
+| `ffmpeg-video-recreator/` | Keyframes, shot list and remake prompts | MIT | Guide only: the upload has no scripts. |
+| `ai-video-prompt/` | Turns a video into generation prompts | Non-commercial licence; the owner has the author's written go-ahead | Needs OpenRouter and DeepSeek keys. |
+
+## Batch 5
+
+| Folder | What it is | Licence | Notes |
+| --- | --- | --- | --- |
+| `motion-studio/` | Short films made with code: brief, block out, look, fix, repeat | MIT (stated in the file) | Only `SKILL.md`; the scripts it mentions were not shared. |
+
+## Copied from
+
+`imykee85/content-engine`, 25 December 2026. Not copied, because they state no licence: `pov-story`, `finn-x-blender-mcp`, `cinema-prompt-library`.
