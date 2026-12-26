@@ -5,6 +5,8 @@ A 57 second blockout film (960x540, no sound), made 23 December 2026. Three frie
 - `race-to-the-light.mp4`: the whole film
 - `storyboards/`: the first "Lighthouse" storyboards (9 frames, 24 frames, 57 seconds) and the 33-frame 3D storyboard of the race
 
+- `source/`: the scene (`s.html`) and the scripts that draw it; `storyboards/source/` has the storyboard pages
+
 | Clip | Length | What happens |
 | --- | --- | --- |
 | `clips/01-intro.mp4` | 10 s | Radar with three blips, then match cuts: headlight, wheel, lenses, lamp |
