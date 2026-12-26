@@ -58,6 +58,18 @@ Remotion, used by several of these, needs a paid licence for companies above a s
 | --- | --- | --- | --- |
 | `motion-studio/` | Short films made with code: brief, block out, look, fix, repeat | MIT (stated in the file) | Only `SKILL.md`; the scripts it mentions were not shared. |
 
+## Batch 6: no licence stated
+
+The files do not say how they may be used. Check with each author before using them commercially.
+
+| Folder | What it is | Notes |
+| --- | --- | --- |
+| `pov-story/` | POV story shorts skill for Blender | Needs Blender 4.2 or newer. |
+| `finn-x-blender-mcp/` | Single-file skill for Blender shots (`SKILL.md`) | Needs Blender with an MCP add-on. |
+| `cinema-prompt-library/` | 45 Blender cinema prompts (PDF) | Companion to `finn-x-blender-mcp`. |
+| `motion-lab/` | Video analysis, captions, highlight cuts, image to SVG | Run `npm install` first. |
+| `orbit-reveal/` | One 8 second documentary intro | See its `CREDITS.md`. |
+
 ## Copied from
 
-`imykee85/content-engine`, 25 December 2026. Not copied, because they state no licence: `pov-story`, `finn-x-blender-mcp`, `cinema-prompt-library`.
+`imykee85/content-engine` and the owner's uploads, 25 and 26 December 2026.
